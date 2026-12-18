@@ -1,0 +1,11 @@
+# For deployment in later versions
+# The following information is metadata, barely human understandable, and only for use when the game is uploaded from this repo to QG3 itself.
+# Comments are lines beginning with a #, like this one.
+QG3-ver: 0.5.0
+QG3-upload-date: 20261218
+QG3-deploy-date: N/A
+QG3-type: Shockwave Flash
+QG3-name: Fling A Thing (decrypted)
+QG3-id: 3-01
+QG3-core: x-shockwave-flash
+QG3-exec: ./suckies-decrypted.swf
